@@ -13,7 +13,7 @@ This repository contains a collection of Python projects I developed while compl
 - 🎲 [Hangman](./Hangman)
 - 🔐 [Password Generator](./Password%20Generator)
 - 🃏 [Blackjack](./Blackjack)
-- 🧮 [Calculator](./Calculator)
+- 🧮 [Calculator](./Simplified%20Calculator)
 
 ---
 

@@ -8,8 +8,6 @@ This repository contains a collection of Python projects I developed while compl
 
 ## Projects
 
-## Projects
-
 - 🏝️ [Treasure Island](./Treasure%20Island)
 - ✂️ [Rock Paper Scissors](./Rock-Paper-Scissors)
 - 🎲 [Hangman](./Hangman)
